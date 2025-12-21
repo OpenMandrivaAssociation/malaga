@@ -19,6 +19,11 @@ Source0:	http://home.arcor.de/bjoern-beutel/malaga/%{name}-%{version}.tgz
 Patch0:	malaga-rename-map_file.diff
 Patch1:	malaga-malshow-lm.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	chrpath
 BuildRequires:	readline-devel
 BuildRequires:	pkgconfig(gtk+-2.0)
