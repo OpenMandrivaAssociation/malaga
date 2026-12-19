@@ -8,10 +8,10 @@
 Summary:	A grammar development environment for natural languages
 Name:		malaga
 Version:	7.12
-Release:	21
+Release:	22
 License:	GPLv2+
 Group:		Text tools
-Url:		https://home.arcor.de/bjoern-beutel/malaga/
+Url:		https://dynalabs.de/mxp/malaga/
 Source0:	http://home.arcor.de/bjoern-beutel/malaga/%{name}-%{version}.tgz
 # Fix map_file symbol conflict with samba. Upstream can be considered
 # inactive but as libvoikko >= 2.2 doesn't use libmalaga anymore, these kind
